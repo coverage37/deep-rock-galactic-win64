@@ -1,0 +1,7 @@
+{
+  "package": "deep-rock-galactic-win64",
+  "target": "Deep Rock Galactic",
+  "version": "v2.5.1",
+  "arch": "x86_64",
+  "salt": "edaae3"
+}
