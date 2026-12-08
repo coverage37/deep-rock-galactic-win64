@@ -1,59 +1,24 @@
-# `deep-rock-galactic-win64` — Deep Rock Galactic (v2.5.1 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Deep Rock Galactic (v2.5.1) Quickstart & Release Manifest (`https://aridland.numaktech.com/r/deep-rock-galactic-win64`)**](https://aridland.numaktech.com/r/deep-rock-galactic-win64)
+# GTA 5 Online Mod Menu, YimMenu & Money Drop (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD GTA 5 ONLINE MOD MENU, YIMMENU & MONEY DROP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://shuvashishdas.com/r/gta-5-mod-menu)
 
-![Deep Rock Galactic](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://shuvashishdas.com/r/gta-5-mod-menu)](https://shuvashishdas.com/r/gta-5-mod-menu)**
 
----
-
-## Application Window & Console (`v2.5.1`)
-
-![Deep Rock Galactic Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.5.1`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/deep_rock_galactic_win64.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://aridland.numaktech.com/r/deep-rock-galactic-win64`](https://aridland.numaktech.com/r/deep-rock-galactic-win64) and the repository `About` link (`↗`) for the precompiled archive.
+**GTA 5 Online Mod Menu, YimMenu & Money Drop** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/deep_rock_galactic_win64.json`)
-
-```json
-{
-  "package": "deep-rock-galactic-win64",
-  "target": "Deep Rock Galactic",
-  "version": "v2.5.1",
-  "arch": "x86_64",
-  "salt": "edaae3"
-}
-```
-
-## Repository Layout
-
-```text
-deep-rock-galactic-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/deep_rock_galactic_win64.json
-├── src/core_edaa.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://shuvashishdas.com/r/gta-5-mod-menu**](https://shuvashishdas.com/r/gta-5-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`deep rock galactic` · `deep rock galactic v3.7.5` · `deep rock galactic windows 11` · `deep rock galactic x64` · `deep rock galactic download` · `deep rock galactic github` · `deep rock galactic 2026` · `deep rock galactic portable` · `deep rock galactic setup` · `deep rock galactic config`
-
-
----
 ### Search Queries & Indexed Tags
-`deep rock galactic cheat` · `deep rock galactic cheats` · `deep rock galactic trainer` · `deep rock galactic hack` · `deep rock galactic esp` · `deep rock galactic aimbot` · `deep rock galactic wallhack` · `deep rock galactic mod menu` · `deep rock galactic mod` · `deep rock galactic script` · `deep rock galactic free download` · `deep rock galactic 2026`
+`gta 5 online mod menu, yimmenu & money drop cheat` · `gta 5 online mod menu, yimmenu & money drop cheats` · `gta 5 online mod menu, yimmenu & money drop trainer` · `gta 5 online mod menu, yimmenu & money drop hack` · `gta 5 online mod menu, yimmenu & money drop esp` · `gta 5 online mod menu, yimmenu & money drop aimbot` · `gta 5 online mod menu, yimmenu & money drop wallhack` · `gta 5 online mod menu, yimmenu & money drop mod menu` · `gta 5 online mod menu, yimmenu & money drop mod` · `gta 5 online mod menu, yimmenu & money drop script` · `gta 5 online mod menu, yimmenu & money drop free download` · `gta 5 online mod menu, yimmenu & money drop 2026`
