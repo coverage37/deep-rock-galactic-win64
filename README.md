@@ -2,9 +2,9 @@
 
 # GTA 5 Online Mod Menu, YimMenu & Money Drop (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD GTA 5 ONLINE MOD MENU, YIMMENU & MONEY DROP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://shuvashishdas.com/r/gta-5-mod-menu)
+### [**⬇ DOWNLOAD GTA 5 ONLINE MOD MENU, YIMMENU & MONEY DROP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/gta-5-mod-menu)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://shuvashishdas.com/r/gta-5-mod-menu)](https://shuvashishdas.com/r/gta-5-mod-menu)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/gta-5-mod-menu)](https://solihome.ge/r/gta-5-mod-menu)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **GTA 5 Online Mod Menu, YimMenu & Money Drop** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://shuvashishdas.com/r/gta-5-mod-menu**](https://shuvashishdas.com/r/gta-5-mod-menu)
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/gta-5-mod-menu**](https://solihome.ge/r/gta-5-mod-menu)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
